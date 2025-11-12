@@ -1,19 +1,60 @@
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="24dp">
+    android:background="#f0f2f5"
+    android:padding="24dp"
+    tools:context=".ForgotPasswordActivity">
 
-    <EditText
-        android:id="@+id/otpCode"
-        android:hint="Nhập mã OTP"
-        android:inputType="number"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
+    <TextView
+        android:id="@+id/appName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="MyBooks"
+        android:textColor="#1877F2"
+        android:textSize="48sp"
+        android:textStyle="bold" />
 
-    <Button
-        android:id="@+id/btnConfirmOTP"
-        android:text="Xác nhận"
+    <LinearLayout
+        android:id="@+id/formLayout"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
-</LinearLayout>
+        android:layout_height="wrap_content"
+        android:layout_below="@id/appName"
+        android:layout_marginTop="60dp"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/email"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Enter your email"
+            android:padding="12dp"
+            android:inputType="textEmailAddress"
+            android:textColor="#000"
+            android:textColorHint="#888" />
+
+        <Button
+            android:id="@+id/btnSendOTP"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#1877F2"
+            android:text="Send OTP"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:textAllCaps="false" />
+
+        <TextView
+            android:id="@+id/txtBackToLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:text="Back to login"
+            android:textColor="#1877F2"
+            android:textSize="14sp" />
+    </LinearLayout>
+</RelativeLayout>
